@@ -1,0 +1,229 @@
+body{
+  background-color: #feffdc;
+}
+                                                            /* START NAVBAR */
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #eb7b12;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon-circle i {
+  color:  #ffffff;
+  font-size: 28px;
+}
+.tagline {
+  font-size: 12px;
+}
+.icon-link i {
+  font-size: 22px;
+  color: #444;
+  transition: 0.2s;
+}
+.icon-link i:hover {
+  color: #ff7a00;
+}
+.profile-img {
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+  border-radius: 1px;          
+  border: 2px solid #ff7a00;   
+}
+                                                        /* END NAVBAR */
+                                                        /* START SECTION1 */
+.container .row img{
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+.recipe-tabs .nav-link {
+  font-weight: 600;
+  color: #555;
+  padding: 10px 20px;
+}
+
+.recipe-tabs .nav-link.active {
+  color: #ff5722;       
+  border-bottom: 3px solid #ff5722;
+  background-color: transparent;
+}
+.instruction-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.step-number {
+  width: 35px;
+  height: 35px;
+  background: #ff6d00;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 18px;
+}
+#try-another-btn {
+  background-color: #ffa653;     
+  border-color: #ff7a00;
+  color: #fff;
+  font-weight: 600;
+  height: 3.5rem;
+  width: 5rem;
+  transition: 0.3s ease;
+  transform: translateY(0);      
+}
+
+#try-another-btn:hover {
+  background-color: #ff7b07;       
+  border-color: #d8731a;
+  transform: translateY(-5px);    
+  box-shadow: 0 8px 20px rgba(255, 122, 0, 0.4);
+
+}
+.icon-btn {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 15px;
+  background-color: #fdecd2; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.icon-btn i {
+  color: #ff5a00; 
+  font-size: 20px;
+}
+
+.icon-btn:hover {
+  transform: translateY(-3px);
+}
+
+.tips-list {
+  margin-top: 1.5rem;
+}
+
+.tip-card {
+  background: #fff8ea;
+  border-radius: 12px;
+  padding: 20px 22px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+  min-height: 72px;
+}
+
+.tip-card::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 8px;
+  bottom: 8px;
+  width: 10px;
+  background: linear-gradient(180deg, #ffb84d, #ffa20a);
+  border-radius: 10px;
+}
+.tip-icon {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ff8a00, #d96b00);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+}
+.tip-text {
+  font-size: 18px;
+  color: #3f4b4f;
+  font-weight: 500;
+  margin: 0;
+}
+.ingredients-box {
+  background: #fff7e9;
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+  padding: 30px;
+}
+.ingredients-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 10px;
+  height: 100%;
+  background: linear-gradient(to bottom, #ffd5c7, #ffe5dc);
+  border-radius: 0 15px 15px 0;
+}
+.index-circle {
+  width: 32px;
+  height: 32px;
+  background: #ff6f1f;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  margin-right: 12px;
+  font-size: 16px;
+}
+.ingredient-item p {
+  font-size: 17px;
+  color: #333;
+}
+
+                                                                         /* Responsive */
+@media (max-width: 576px) {
+  .ingredients-box {
+    padding: 20px;
+  }
+  .index-circle {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+  .ingredient-item p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 576px) {
+  .tip-text { font-size: 16px; }
+  .tip-card { padding: 16px; }
+}
+@media (max-width: 576px) {
+  .recipe-tabs .nav-link {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .instruction-step {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .step-number {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+}
+                                                        /* END SECTION1 */
